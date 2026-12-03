@@ -1,0 +1,40 @@
+{
+  "name": "breakpoint-blockchainiq-vercel-ai-x402",
+  "version": "1.0.0",
+  "description": "Production-ready Vercel AI SDK tools for Blockchain IQ x402 API (USDC on Base) with BreakPoint QA Labs spend-loop & SSRF guardrails.",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "check": "tsx src/check.ts",
+    "demo": "tsx src/demo.ts",
+    "test": "node --test tests/integration.test.mjs"
+  },
+  "keywords": [
+    "x402",
+    "blockchain-iq",
+    "vercel-ai-sdk",
+    "ai-agents",
+    "usdc",
+    "base",
+    "web3",
+    "breakpoint-qa-labs"
+  ],
+  "author": "BreakPoint QA Labs <breakpoint.qa.labs@gmail.com>",
+  "license": "MIT",
+  "dependencies": {
+    "@ai-sdk/openai": "^1.3.0",
+    "@x402/evm": "^2.0.0",
+    "@x402/fetch": "^2.0.0",
+    "ai": "^4.3.0",
+    "dotenv": "^16.4.7",
+    "viem": "^2.23.0",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "tsx": "^4.19.3",
+    "typescript": "^5.7.3"
+  }
+}
