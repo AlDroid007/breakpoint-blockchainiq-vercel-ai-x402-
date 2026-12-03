@@ -1,7 +1,7 @@
 {
   "name": "breakpoint-blockchainiq-vercel-ai-x402",
-  "version": "1.0.0",
-  "description": "Production-ready Vercel AI SDK tools for Blockchain IQ x402 API (USDC on Base) with BreakPoint QA Labs spend-loop & SSRF guardrails.",
+  "version": "2.0.0",
+  "description": "The Financial Firewall & Vercel AI SDK toolkit for Blockchain IQ x402 API (USDC on Base): pre-sign price-spike & asset-pinning firewall, free dry-run quoting, Anti-Burn TTL cache, SHA-256 audit ledger with BaseScan receipts, and built-in Red-Team simulator.",
   "type": "module",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
@@ -9,6 +9,7 @@
     "build": "tsc",
     "check": "tsx src/check.ts",
     "demo": "tsx src/demo.ts",
+    "redteam": "tsx src/redteam.ts",
     "test": "node --test tests/integration.test.mjs"
   },
   "keywords": [
@@ -16,9 +17,12 @@
     "blockchain-iq",
     "vercel-ai-sdk",
     "ai-agents",
+    "financial-firewall",
     "usdc",
     "base",
     "web3",
+    "security",
+    "audit-ledger",
     "breakpoint-qa-labs"
   ],
   "author": "BreakPoint QA Labs <breakpoint.qa.labs@gmail.com>",
